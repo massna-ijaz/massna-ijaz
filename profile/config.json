@@ -4,7 +4,7 @@
   "fullName": "Massna Ijaz",
   "role": "Machine Learning Engineer and Computer Vision Researcher",
   "location": "Phalia, Punjab, Pakistan",
-  "bio": "Massna Ijaz is a machine learning engineer and computer vision researcher from Phalia, Punjab, Pakistan, and a final-year BS Computer Science student at the University of Gujrat. Current work: RestoPulse+, a multi-tenant restaurant platform, and research on CNN attention for remote sensing images.",
+  "bio": "[Massna Ijaz](https://massna-ijaz-portfolio.vercel.app) is a machine learning engineer and computer vision researcher from Phalia, Punjab, Pakistan, and a final-year BS Computer Science student at the University of Gujrat. Current work: RestoPulse+, a multi-tenant restaurant platform, and research on CNN attention for remote sensing images.",
   "about": [
     {
       "message": "build RestoPulse+, a restaurant platform (final year)",
@@ -109,17 +109,17 @@
       "name": "SmartDine AI",
       "url": "https://github.com/massna-ijaz/Smart-Dine",
       "description": "Restaurant operations with live kitchen display, inventory accounting and demand forecasts.",
-      "language": "PLpgSQL",
+      "language": "Python",
       "tags": [
         "FastAPI",
-        "Supabase",
-        "Groq"
+        "Next.js",
+        "PostgreSQL"
       ]
     },
     {
       "name": "Hybrid RAG Assistant",
       "url": "https://github.com/massna-ijaz/Academic-Research-Assistant-Hybrid-RAG-Engine",
-      "description": "Research chatbot that answers from your PDFs and CSVs and cites its sources.",
+      "description": "Research assistant that finds passages by meaning or exact words and shows them with each answer.",
       "language": "Python",
       "tags": [
         "LangChain",
@@ -133,8 +133,8 @@
       "description": "Builds a knowledge graph from PDFs and answers questions by traversing it.",
       "language": "Python",
       "tags": [
-        "Graph RAG",
-        "LLM"
+        "Neo4j",
+        "LangChain"
       ]
     },
     {
@@ -171,13 +171,97 @@
         "Three.js",
         "MediaPipe"
       ]
+    },
+    {
+      "name": "Jarvis",
+      "url": "https://github.com/massna-ijaz/Academic-Research-Copilot-For-Students-Researchers-",
+      "description": "AI assistant for Outlook email, calendar and To Do, by text or live voice.",
+      "language": "Python",
+      "tags": [
+        "LangGraph",
+        "LiveKit",
+        "Microsoft Graph API"
+      ]
+    },
+    {
+      "name": "AgentForge",
+      "url": "https://github.com/massna-ijaz/Multi-Agent-Software-Development-Workflow-using-CrewAI",
+      "description": "Team of 8 AI agents that turns a requirement into a design, code, tests and reviews.",
+      "language": "Python",
+      "tags": [
+        "CrewAI",
+        "Groq"
+      ]
+    },
+    {
+      "name": "Serene Touch",
+      "url": "https://github.com/massna-ijaz/Serene-Touch",
+      "description": "Demo beauty store with an AI agent that takes sample orders in chat.",
+      "language": "TypeScript",
+      "tags": [
+        "React",
+        "FastAPI",
+        "LangGraph"
+      ]
+    },
+    {
+      "name": "E-Clinix",
+      "url": "https://github.com/massna-ijaz/Medical-Consultant-AI-ChatBot",
+      "description": "Demo of an AI medical chatbot with sign-in, chat history and a strict mode for urgent symptoms.",
+      "language": "Python",
+      "tags": [
+        "FastAPI",
+        "Supabase"
+      ]
+    },
+    {
+      "name": "Python MCP Agent Chatbot",
+      "url": "https://github.com/massna-ijaz/MCP-tested",
+      "description": "Chatbot that calls Python tools through the Model Context Protocol.",
+      "language": "Python",
+      "tags": [
+        "MCP",
+        "FastAPI",
+        "Groq"
+      ]
+    },
+    {
+      "name": "Restaurant Management System",
+      "url": "https://github.com/massna-ijaz/restaurant-management",
+      "description": "Orders, recipes, stock and expenses for a single restaurant.",
+      "language": "Python",
+      "tags": [
+        "FastAPI",
+        "PostgreSQL",
+        "React"
+      ]
+    },
+    {
+      "name": "Library Management API",
+      "url": "https://github.com/massna-ijaz/Library-system-FastApi",
+      "description": "Small REST API for books that saves to a JSON file.",
+      "language": "Python",
+      "tags": [
+        "FastAPI",
+        "Pydantic"
+      ]
+    },
+    {
+      "name": "Research portfolio",
+      "url": "https://github.com/massna-ijaz/massna-ijaz-portfolio",
+      "description": "Website with an aerial landscape drawn in code and image filters that run in the browser.",
+      "language": "JavaScript",
+      "tags": [
+        "React",
+        "Vite"
+      ]
     }
   ],
   "links": [
     {
-      "name": "GitHub",
-      "url": "https://github.com/massna-ijaz",
-      "icon": "siGithub"
+      "name": "Portfolio",
+      "url": "https://massna-ijaz-portfolio.vercel.app",
+      "icon": "globe"
     },
     {
       "name": "LinkedIn",
@@ -188,6 +272,13 @@
       "name": "Email",
       "url": "mailto:massnacreator1322@gmail.com",
       "icon": "siGmail"
+    }
+  ],
+  "publications": [
+    {
+      "title": "A systematic literature review of agentic AI systems for autonomous prevention, detection, and mitigation of cyber attacks in critical infrastructure",
+      "url": "https://doi.org/10.71146/kjmr713",
+      "where": "Kashf Journal of Multidisciplinary Research, December 2025, with five co-authors."
     }
   ]
 }
