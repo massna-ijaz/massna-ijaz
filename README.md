@@ -3,6 +3,8 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg"><img src="profile/cards/header-light.svg" width="100%" alt="Massna Ijaz, Machine Learning Engineer and Computer Vision Researcher, Phalia, Punjab, Pakistan"></picture>
 
+Massna Ijaz is a machine learning engineer and computer vision researcher from Phalia, Punjab, Pakistan, and a final-year BS Computer Science student at the University of Gujrat. Current work: RestoPulse+, a multi-tenant restaurant platform, and research on CNN attention for remote sensing images.
+
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img src="profile/cards/about-light.svg" width="100%" alt="About: build RestoPulse+, a restaurant platform (final year) (now); research CNN attention for remote sensing images (2026); finish 12-week AI internship at Zylo Technologies, Lahore (Sep 2026); publish a review of agentic AI for cyber attack prevention (2025); start BS Computer Science at University of Gujrat (Aug 2023)"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg"><img src="profile/cards/stack-light.svg" width="100%" alt="Stack: Python, TypeScript, JavaScript, Django, FastAPI, Next.js, React, Tailwind, LangChain, LangGraph, CrewAI, Qdrant, PostgreSQL, Supabase, Docker, Jupyter"></picture>
@@ -30,3 +32,28 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/footer-dark.svg"><img src="profile/cards/footer-light.svg" width="100%" alt="git push origin main: everything up-to-date"></picture>
 
 </div>
+
+<details>
+<summary>Text version: projects, skills and contact</summary>
+
+### Projects by Massna Ijaz
+
+- [RestoPulse+](https://github.com/massna-ijaz/RestoPulse): Multi-tenant cloud platform for restaurants: POS, kitchen display, analytics and an AI assistant. Built with TypeScript, Django, Next.js, PostgreSQL.
+- [SmartDine AI](https://github.com/massna-ijaz/Smart-Dine): Restaurant operations with live kitchen display, inventory accounting and demand forecasts. Built with PLpgSQL, FastAPI, Supabase, Groq.
+- [Hybrid RAG Assistant](https://github.com/massna-ijaz/Academic-Research-Assistant-Hybrid-RAG-Engine): Research chatbot that answers from your PDFs and CSVs and cites its sources. Built with Python, LangChain, Qdrant, BM25.
+- [Graph RAG Explorer](https://github.com/massna-ijaz/graph-rag-explorer): Builds a knowledge graph from PDFs and answers questions by traversing it. Built with Python, Graph RAG, LLM.
+- [Massna Laptop Store](https://github.com/massna-ijaz/massna-laptop-store): Laptop store with brand pages, specs, cart and checkout that saves orders to a database. Built with JavaScript, React, Express, MongoDB.
+- [Wren byTech Store](https://github.com/massna-ijaz/wren-bytech-laptop-store): Laptop store with cart, checkout, EmailJS contact form and a draggable help chatbot. Built with JavaScript, React, Express, EmailJS.
+- [ULTRON v2.0](https://github.com/massna-ijaz/ULTRON-v2.0): 3D holographic AI voice assistant with hand gesture and Android phone control. Built with TypeScript, Next.js, Three.js, MediaPipe.
+
+### Skills
+
+Python, TypeScript, JavaScript, Django, FastAPI, Next.js, React, Tailwind, LangChain, LangGraph, CrewAI, Qdrant, PostgreSQL, Supabase, Docker, Jupyter
+
+### Contact
+
+- GitHub: https://github.com/massna-ijaz
+- LinkedIn: https://www.linkedin.com/in/massna-ijaz-ba7278398/
+- Email: massnacreator1322@gmail.com
+
+</details>
