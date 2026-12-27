@@ -4,6 +4,7 @@
   "fullName": "Massna Ijaz",
   "role": "Machine Learning Engineer and Computer Vision Researcher",
   "location": "Phalia, Punjab, Pakistan",
+  "bio": "Massna Ijaz is a machine learning engineer and computer vision researcher from Phalia, Punjab, Pakistan, and a final-year BS Computer Science student at the University of Gujrat. Current work: RestoPulse+, a multi-tenant restaurant platform, and research on CNN attention for remote sensing images.",
   "about": [
     {
       "message": "build RestoPulse+, a restaurant platform (final year)",
@@ -156,6 +157,19 @@
         "React",
         "Express",
         "EmailJS"
+      ]
+    }
+  ],
+  "moreProjects": [
+    {
+      "name": "ULTRON v2.0",
+      "url": "https://github.com/massna-ijaz/ULTRON-v2.0",
+      "description": "3D holographic AI voice assistant with hand gesture and Android phone control.",
+      "language": "TypeScript",
+      "tags": [
+        "Next.js",
+        "Three.js",
+        "MediaPipe"
       ]
     }
   ],
