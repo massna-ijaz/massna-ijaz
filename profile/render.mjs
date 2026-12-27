@@ -72,10 +72,12 @@ async function svg(w, h, t, label, body, { sample = false, css = '' } = {}) {
 }
 
 function icon(name, x, y, size, fill) {
-  // simple-icons has no LinkedIn logo, so that one is a plain drawn "in"
-  const path = name === 'linkedin'
-    ? 'M3 9h4v12H3zM5 3a2.2 2.2 0 1 1 0 4.4A2.2 2.2 0 0 1 5 3zM9.5 9h3.8v1.7c.6-1.1 1.9-2 3.8-2 3.6 0 4.4 2.3 4.4 5.4V21h-4v-6.100c0-1.500-.1-3.300-2-3.300s-2.100 1.500-2.100 3.200V21h-3.900z'
-    : icons[name]?.path;
+  // simple-icons has no LinkedIn logo and no globe, so those two are drawn here
+  const drawn = {
+    linkedin: 'M3 9h4v12H3zM5 3a2.2 2.2 0 1 1 0 4.4A2.2 2.2 0 0 1 5 3zM9.5 9h3.8v1.7c.6-1.1 1.9-2 3.8-2 3.6 0 4.4 2.3 4.4 5.4V21h-4v-6.100c0-1.500-.1-3.300-2-3.300s-2.100 1.500-2.100 3.200V21h-3.900z',
+    globe: 'M12 2a10 10 0 1 0 0 20a10 10 0 1 0 0-20zM12 4a8 8 0 1 1 0 16a8 8 0 1 1 0-16zM12 2a5 10 0 1 0 0 20a5 10 0 1 0 0-20zM12 4a3 8 0 1 1 0 16a3 8 0 1 1 0-16zM3 11v2h18v-2z',
+  };
+  const path = drawn[name] ?? icons[name]?.path;
   if (!path) throw new Error(`Unknown icon "${name}" in config.json`);
   return `<path transform="translate(${x} ${y}) scale(${r1(size / 24)})" d="${path}" fill="${fill}"/>`;
 }
@@ -317,13 +319,18 @@ const linkWidth = `${Math.floor(97 / Math.max(3, cfg.links.length))}%`;
 // Search engines and AI assistants read text, not the words drawn inside the cards
 const projectText = [...cfg.projects, ...(cfg.moreProjects ?? [])]
   .map((p) => `- [${p.name}](${p.url}): ${p.description} Built with ${[p.language, ...p.tags].join(', ')}.`);
+const paperText = (cfg.publications ?? []).map((p) => `- [${p.title}](${p.url}), ${p.where}`);
 const linkText = cfg.links.map((l) => `- ${l.name}: ${l.url.replace('mailto:', '')}`);
 const textVersion = `<details>
-<summary>Text version: projects, skills and contact</summary>
+<summary>Text version: projects, publication, skills and contact</summary>
 
 ### Projects by ${cfg.fullName}
 
 ${projectText.join('\n')}
+
+### Publication
+
+${paperText.join('\n')}
 
 ### Skills
 
