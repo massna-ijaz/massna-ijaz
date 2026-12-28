@@ -4,7 +4,7 @@
   "fullName": "Massna Ijaz",
   "role": "Machine Learning Engineer and Computer Vision Researcher",
   "location": "Phalia, Punjab, Pakistan",
-  "bio": "[Massna Ijaz](https://massna-ijaz-portfolio.vercel.app) is a machine learning engineer and computer vision researcher from Phalia, Punjab, Pakistan, and a final-year BS Computer Science student at the University of Gujrat. Current work: RestoPulse+, a multi-tenant restaurant platform, and research on CNN attention for remote sensing images.",
+  "bio": "[Massna Ijaz](https://massnaijaz.xyz) is a machine learning engineer and computer vision researcher from Phalia, Punjab, Pakistan, and a final-year BS Computer Science student at the University of Gujrat. He wrote the open-source Python libraries [Braid](https://massnaijaz.xyz/braid/), [Baaz](https://massnaijaz.xyz/baaz/), [Fehrist](https://massnaijaz.xyz/fehrist/) and [Kasauti](https://massnaijaz.xyz/kasauti/). He is now working on RestoPulse+, a multi-tenant restaurant platform, and on CNN attention for remote sensing images.",
   "about": [
     {
       "message": "build RestoPulse+, a restaurant platform (final year)",
@@ -95,6 +95,46 @@
   ],
   "projects": [
     {
+      "name": "Braid",
+      "url": "https://github.com/massna-ijaz/braid",
+      "description": "Joins several neural networks into one classifier and tells whether the gain is real.",
+      "language": "Python",
+      "tags": [
+        "NumPy",
+        "PyPI"
+      ]
+    },
+    {
+      "name": "Baaz",
+      "url": "https://github.com/massna-ijaz/baaz",
+      "description": "Tells which of 46 places an aerial or satellite picture shows, offline and without a GPU.",
+      "language": "Python",
+      "tags": [
+        "ONNX Runtime",
+        "PyPI"
+      ]
+    },
+    {
+      "name": "Fehrist",
+      "url": "https://github.com/massna-ijaz/fehrist",
+      "description": "Searches the text inside Notion pages, offline, and has an MCP server for Claude.",
+      "language": "Python",
+      "tags": [
+        "SQLite",
+        "MCP",
+        "PyPI"
+      ]
+    },
+    {
+      "name": "Kasauti",
+      "url": "https://github.com/massna-ijaz/kasauti",
+      "description": "Finds hallucinations in RAG answers without calling a language model. Checks every sentence.",
+      "language": "Python",
+      "tags": [
+        "PyPI"
+      ]
+    },
+    {
       "name": "RestoPulse+",
       "url": "https://github.com/massna-ijaz/RestoPulse",
       "description": "Multi-tenant cloud platform for restaurants: POS, kitchen display, analytics and an AI assistant.",
@@ -135,28 +175,6 @@
       "tags": [
         "Neo4j",
         "LangChain"
-      ]
-    },
-    {
-      "name": "Massna Laptop Store",
-      "url": "https://github.com/massna-ijaz/massna-laptop-store",
-      "description": "Laptop store with brand pages, specs, cart and checkout that saves orders to a database.",
-      "language": "JavaScript",
-      "tags": [
-        "React",
-        "Express",
-        "MongoDB"
-      ]
-    },
-    {
-      "name": "Wren byTech Store",
-      "url": "https://github.com/massna-ijaz/wren-bytech-laptop-store",
-      "description": "Laptop store with cart, checkout, EmailJS contact form and a draggable help chatbot.",
-      "language": "JavaScript",
-      "tags": [
-        "React",
-        "Express",
-        "EmailJS"
       ]
     }
   ],
@@ -255,12 +273,34 @@
         "React",
         "Vite"
       ]
+    },
+    {
+      "name": "Massna Laptop Store",
+      "url": "https://github.com/massna-ijaz/massna-laptop-store",
+      "description": "Laptop store with brand pages, specs, cart and checkout that saves orders to a database.",
+      "language": "JavaScript",
+      "tags": [
+        "React",
+        "Express",
+        "MongoDB"
+      ]
+    },
+    {
+      "name": "Wren byTech Store",
+      "url": "https://github.com/massna-ijaz/wren-bytech-laptop-store",
+      "description": "Laptop store with cart, checkout, EmailJS contact form and a draggable help chatbot.",
+      "language": "JavaScript",
+      "tags": [
+        "React",
+        "Express",
+        "EmailJS"
+      ]
     }
   ],
   "links": [
     {
       "name": "Portfolio",
-      "url": "https://massna-ijaz-portfolio.vercel.app",
+      "url": "https://massnaijaz.xyz",
       "icon": "globe"
     },
     {
