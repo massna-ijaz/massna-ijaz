@@ -4,7 +4,7 @@
   "fullName": "Massna Ijaz",
   "role": "Machine Learning Engineer and Computer Vision Researcher",
   "location": "Phalia, Punjab, Pakistan",
-  "bio": "[Massna Ijaz](https://massnaijaz.xyz) is a machine learning engineer and computer vision researcher from Phalia, Punjab, Pakistan, and a final-year BS Computer Science student at the University of Gujrat. He wrote the open-source Python libraries [Braid](https://massnaijaz.xyz/braid/), [Baaz](https://massnaijaz.xyz/baaz/), [Fehrist](https://massnaijaz.xyz/fehrist/) and [Kasauti](https://massnaijaz.xyz/kasauti/). He is now working on RestoPulse+, a multi-tenant restaurant platform, and on CNN attention for remote sensing images.",
+  "bio": "[Massna Ijaz](https://massnaijaz.xyz) is a machine learning engineer and computer vision researcher from Phalia, Punjab, Pakistan, and a final-year BS Computer Science student at the University of Gujrat. He wrote the open-source Python libraries [Ferry](https://massnaijaz.xyz/ferry/), [Braid](https://massnaijaz.xyz/braid/), [Baaz](https://massnaijaz.xyz/baaz/), [Fehrist](https://massnaijaz.xyz/fehrist/) and [Kasauti](https://massnaijaz.xyz/kasauti/). He is now working on RestoPulse+, a multi-tenant restaurant platform, and on CNN attention for remote sensing images.",
   "about": [
     {
       "message": "build RestoPulse+, a restaurant platform (final year)",
@@ -95,6 +95,17 @@
   ],
   "projects": [
     {
+      "name": "Ferry",
+      "url": "https://github.com/massna-ijaz/ferry",
+      "description": "Sends large files from a link straight to Google Drive, without downloading them.",
+      "language": "Python",
+      "tags": [
+        "Apps Script",
+        "Chrome",
+        "PyPI"
+      ]
+    },
+    {
       "name": "Braid",
       "url": "https://github.com/massna-ijaz/braid",
       "description": "Joins several neural networks into one classifier and tells whether the gain is real.",
@@ -166,7 +177,9 @@
         "Qdrant",
         "BM25"
       ]
-    },
+    }
+  ],
+  "moreProjects": [
     {
       "name": "Graph RAG Explorer",
       "url": "https://github.com/massna-ijaz/graph-rag-explorer",
@@ -176,9 +189,7 @@
         "Neo4j",
         "LangChain"
       ]
-    }
-  ],
-  "moreProjects": [
+    },
     {
       "name": "ULTRON v2.0",
       "url": "https://github.com/massna-ijaz/ULTRON-v2.0",
