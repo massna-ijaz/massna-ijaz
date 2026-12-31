@@ -4,7 +4,7 @@
   "fullName": "Massna Ijaz",
   "role": "Machine Learning Engineer and Computer Vision Researcher",
   "location": "Phalia, Punjab, Pakistan",
-  "bio": "[Massna Ijaz](https://massnaijaz.xyz) is a machine learning engineer and computer vision researcher from Phalia, Punjab, Pakistan, and a final-year BS Computer Science student at the University of Gujrat. He wrote the open-source Python libraries [Ferry](https://massnaijaz.xyz/ferry/), [Braid](https://massnaijaz.xyz/braid/), [Baaz](https://massnaijaz.xyz/baaz/), [Fehrist](https://massnaijaz.xyz/fehrist/) and [Kasauti](https://massnaijaz.xyz/kasauti/). He is now working on RestoPulse+, a multi-tenant restaurant platform, and on CNN attention for remote sensing images.",
+  "bio": "[Massna Ijaz](https://massnaijaz.xyz) is a machine learning engineer and computer vision researcher from Phalia, Punjab, Pakistan, and a final-year BS Computer Science student at the University of Gujrat. He wrote the Python libraries [Ferry](https://massnaijaz.xyz/ferry/), [Braid](https://massnaijaz.xyz/braid/), [Baaz](https://massnaijaz.xyz/baaz/), [Fehrist](https://massnaijaz.xyz/fehrist/) and [Kasauti](https://massnaijaz.xyz/kasauti/). He is now working on RestoPulse+, a multi-tenant restaurant platform, and on CNN attention for remote sensing images.",
   "about": [
     {
       "message": "build RestoPulse+, a restaurant platform (final year)",
@@ -97,7 +97,7 @@
     {
       "name": "Ferry",
       "url": "https://github.com/massna-ijaz/ferry",
-      "description": "Sends large files from a link straight to Google Drive, without downloading them.",
+      "description": "Sends large files from a link straight to Google Drive or OneDrive, without downloading them.",
       "language": "Python",
       "tags": [
         "Apps Script",
